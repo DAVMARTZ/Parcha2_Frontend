@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+
+<html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PARCHA2 - Home</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Inter:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error-container": "#93000a",
+                        "tertiary": "#603ce2",
+                        "on-primary-fixed": "#251a00",
+                        "on-primary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "on-background": "#1b1b20",
+                        "surface-bright": "#fbf8ff",
+                        "outline-variant": "#d2c5ad",
+                        "secondary": "#b3253d",
+                        "surface-variant": "#e4e1e8",
+                        "secondary-fixed": "#ffdada",
+                        "inverse-on-surface": "#f2eff6",
+                        "surface-dim": "#dbd9e0",
+                        "on-tertiary-fixed-variant": "#4816cb",
+                        "surface-container-low": "#f5f2f9",
+                        "tertiary-container": "#d3c9ff",
+                        "on-secondary": "#ffffff",
+                        "secondary-container": "#ff5e70",
+                        "surface": "#fbf8ff",
+                        "tertiary-fixed-dim": "#cabeff",
+                        "on-error": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-container": "#ffc83d",
+                        "on-primary-container": "#715400",
+                        "background": "#fbf8ff",
+                        "on-primary-fixed-variant": "#5b4300",
+                        "on-secondary-fixed-variant": "#910228",
+                        "on-tertiary-container": "#5a34dc",
+                        "primary-fixed-dim": "#f5bf34",
+                        "on-secondary-fixed": "#40000c",
+                        "on-secondary-container": "#640018",
+                        "on-tertiary-fixed": "#1c0062",
+                        "error-container": "#ffdad6",
+                        "on-surface": "#1b1b20",
+                        "inverse-surface": "#303035",
+                        "primary-fixed": "#ffdf9c",
+                        "tertiary-fixed": "#e6deff",
+                        "surface-container-high": "#eae7ee",
+                        "outline": "#817661",
+                        "secondary-fixed-dim": "#ffb3b6",
+                        "on-surface-variant": "#4f4634",
+                        "surface-container": "#f0edf4",
+                        "surface-tint": "#785a00",
+                        "surface-container-highest": "#e4e1e8",
+                        "inverse-primary": "#f5bf34",
+                        "primary": "#785a00"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-max": "1280px",
+                        "xl": "64px",
+                        "base": "8px",
+                        "sm": "12px",
+                        "lg": "40px",
+                        "gutter": "20px",
+                        "md": "24px",
+                        "xs": "4px",
+                        "margin-desktop": "32px",
+                        "margin-mobile": "16px"
+                    },
+                    "fontFamily": {
+                        "button": ["Plus Jakarta Sans"],
+                        "label-md": ["Plus Jakarta Sans"],
+                        "body-md": ["Inter"],
+                        "display-lg": ["Plus Jakarta Sans"],
+                        "headline-lg-mobile": ["Plus Jakarta Sans"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "body-lg": ["Inter"],
+                        "headline-lg": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "button": ["16px", { "lineHeight": "24px", "fontWeight": "700" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+                        "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "700" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .icon-fill {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen pb-[100px]">
+<!-- TopAppBar -->
+<header class="docked full-width top-0 bg-surface dark:bg-background flat no shadows flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 sticky z-40">
+<div class="w-10 h-10 rounded-full overflow-hidden flex-shrink-0 cursor-pointer hover:bg-surface-variant/50 transition-colors flex items-center justify-center bg-surface-container">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed-dim">account_circle</span>
+</div>
+<h1 class="text-headline-md font-headline-md font-extrabold text-on-background dark:text-surface-bright tracking-tight">PARCHA2</h1>
+<button class="w-10 h-10 rounded-full flex items-center justify-center hover:bg-surface-variant/50 dark:hover:bg-surface-variant/10 transition-colors text-primary dark:text-primary-fixed-dim">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</header>
+<main class="px-margin-mobile md:px-margin-desktop mt-4 md:max-w-container-max md:mx-auto">
+<!-- Welcome & Search -->
+<section class="mb-lg">
+<h2 class="text-headline-lg-mobile font-headline-lg-mobile text-on-surface mb-md">
+                ¡Tu próximo plan está más cerca de lo que piensas!
+            </h2>
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline group-focus-within:text-primary transition-colors">search</span>
+<input class="w-full bg-surface-container-low border border-surface-variant focus:border-primary focus:ring-2 focus:ring-primary/20 rounded-full py-4 pl-12 pr-4 text-body-md font-body-md text-on-surface placeholder:text-on-surface-variant/70 transition-all shadow-[0_4px_20px_rgba(31,31,36,0.05)] outline-none" placeholder="¿Qué quieres hacer hoy?" type="text"/>
+</div>
+</section>
+<!-- Categories Grid -->
+<section class="mb-lg">
+<div class="flex justify-between items-end mb-sm">
+<h3 class="text-headline-md font-headline-md text-on-background">Explora</h3>
+<button class="text-label-md font-label-md text-primary hover:text-primary-fixed-dim transition-colors">Ver todo</button>
+</div>
+<div class="grid grid-cols-4 gap-base md:gap-sm">
+<!-- Sports -->
+<button class="flex flex-col items-center gap-xs group">
+<div class="w-14 h-14 md:w-20 md:h-20 rounded-[24px] bg-tertiary-container flex items-center justify-center group-hover:scale-95 transition-transform duration-200 shadow-[0_4px_20px_rgba(31,31,36,0.05)]">
+<span class="material-symbols-outlined text-on-tertiary-container text-[28px]">sports_soccer</span>
+</div>
+<span class="text-label-md font-label-md text-on-surface-variant">Deportes</span>
+</button>
+<!-- Culture -->
+<button class="flex flex-col items-center gap-xs group">
+<div class="w-14 h-14 md:w-20 md:h-20 rounded-[24px] bg-secondary-container flex items-center justify-center group-hover:scale-95 transition-transform duration-200 shadow-[0_4px_20px_rgba(31,31,36,0.05)]">
+<span class="material-symbols-outlined text-on-secondary-container text-[28px]">theater_comedy</span>
+</div>
+<span class="text-label-md font-label-md text-on-surface-variant">Cultura</span>
+</button>
+<!-- Nature -->
+<button class="flex flex-col items-center gap-xs group">
+<div class="w-14 h-14 md:w-20 md:h-20 rounded-[24px] bg-primary-container flex items-center justify-center group-hover:scale-95 transition-transform duration-200 shadow-[0_4px_20px_rgba(31,31,36,0.05)]">
+<span class="material-symbols-outlined text-on-primary-container text-[28px]">park</span>
+</div>
+<span class="text-label-md font-label-md text-on-surface-variant">Naturaleza</span>
+</button>
+<!-- Social -->
+<button class="flex flex-col items-center gap-xs group">
+<div class="w-14 h-14 md:w-20 md:h-20 rounded-[24px] bg-error-container flex items-center justify-center group-hover:scale-95 transition-transform duration-200 shadow-[0_4px_20px_rgba(31,31,36,0.05)]">
+<span class="material-symbols-outlined text-on-error-container text-[28px]">groups</span>
+</div>
+<span class="text-label-md font-label-md text-on-surface-variant">Social</span>
+</button>
+<!-- Food -->
+<button class="flex flex-col items-center gap-xs group mt-2">
+<div class="w-14 h-14 md:w-20 md:h-20 rounded-[24px] bg-surface-variant flex items-center justify-center group-hover:scale-95 transition-transform duration-200 shadow-[0_4px_20px_rgba(31,31,36,0.05)]">
+<span class="material-symbols-outlined text-on-surface-variant text-[28px]">restaurant</span>
+</div>
+<span class="text-label-md font-label-md text-on-surface-variant">Comida</span>
+</button>
+<!-- Art -->
+<button class="flex flex-col items-center gap-xs group mt-2">
+<div class="w-14 h-14 md:w-20 md:h-20 rounded-[24px] bg-tertiary-fixed flex items-center justify-center group-hover:scale-95 transition-transform duration-200 shadow-[0_4px_20px_rgba(31,31,36,0.05)]">
+<span class="material-symbols-outlined text-on-tertiary-fixed text-[28px]">palette</span>
+</div>
+<span class="text-label-md font-label-md text-on-surface-variant">Arte</span>
+</button>
+<!-- Music -->
+<button class="flex flex-col items-center gap-xs group mt-2">
+<div class="w-14 h-14 md:w-20 md:h-20 rounded-[24px] bg-secondary-fixed flex items-center justify-center group-hover:scale-95 transition-transform duration-200 shadow-[0_4px_20px_rgba(31,31,36,0.05)]">
+<span class="material-symbols-outlined text-on-secondary-fixed text-[28px]">music_note</span>
+</div>
+<span class="text-label-md font-label-md text-on-surface-variant">Música</span>
+</button>
+<!-- Other -->
+<button class="flex flex-col items-center gap-xs group mt-2">
+<div class="w-14 h-14 md:w-20 md:h-20 rounded-[24px] bg-primary-fixed flex items-center justify-center group-hover:scale-95 transition-transform duration-200 shadow-[0_4px_20px_rgba(31,31,36,0.05)]">
+<span class="material-symbols-outlined text-on-primary-fixed text-[28px]">more_horiz</span>
+</div>
+<span class="text-label-md font-label-md text-on-surface-variant">Otros</span>
+</button>
+</div>
+</section>
+<!-- Featured Event -->
+<section>
+<h3 class="text-headline-md font-headline-md text-on-background mb-sm">Destacado para ti</h3>
+<article class="bg-surface-container-lowest rounded-[24px] overflow-hidden shadow-[0_4px_20px_rgba(31,31,36,0.05)] hover:shadow-[0_12px_32px_rgba(31,31,36,0.10)] transition-shadow duration-300 relative group cursor-pointer">
+<div class="relative h-48 md:h-64 w-full">
+<div class="bg-cover bg-center w-full h-full" data-alt="A vibrant outdoor yoga session in a bright, sunlit green park. The scene is shot from a slightly elevated angle showing a group of people on colorful yoga mats under a clear blue sky. The lighting is optimistic, creating soft shadows. The overall aesthetic feels healthy, energetic, and perfectly fits a modern, colorful mobile app." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBG5KEDss202bUhbbe8cpxar5LhW4bxQ9ixkZ_OBGOhnO3Gys16PaHEyir8-RxAMjlqIOxx1WY_pbCTikB3R5CpWjKwzkCGpibAPufhUiAEX9L0weFKpXp3JzCFYe9z6LF09_7C4jvheIqx-0RijiJG_XztzaE7FQS_z0EsUDqObnpQ05yy-TwWnWa7wZD-x-10zzroXPrAVhKDM0RUZqTpsKBFFaSzRi85GS3goGC32h4Gg6Sdd5CW3Q')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-transparent"></div>
+<button class="absolute top-4 right-4 w-10 h-10 rounded-full bg-surface/80 backdrop-blur-md flex items-center justify-center text-primary hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+<div class="absolute top-4 left-4">
+<span class="bg-primary-container text-on-primary-container text-label-md font-label-md px-3 py-1 rounded-full">
+                            Bienestar
+                        </span>
+</div>
+</div>
+<div class="p-4 md:p-6">
+<div class="flex justify-between items-start mb-2">
+<h4 class="text-headline-md font-headline-md text-on-surface">Yoga al aire libre</h4>
+<div class="flex items-center gap-1 text-primary-fixed-dim">
+<span class="material-symbols-outlined icon-fill text-[20px]">star</span>
+<span class="text-label-md font-label-md text-on-surface">4.8</span>
+</div>
+</div>
+<div class="flex items-center gap-4 text-on-surface-variant mb-4">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">location_on</span>
+<span class="text-body-md font-body-md">2.5 km</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">calendar_today</span>
+<span class="text-body-md font-body-md">Sáb, 10:00 AM</span>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<div class="flex -space-x-2">
+<div class="w-8 h-8 rounded-full bg-secondary-container border-2 border-surface-container-lowest"></div>
+<div class="w-8 h-8 rounded-full bg-tertiary-container border-2 border-surface-container-lowest"></div>
+<div class="w-8 h-8 rounded-full bg-primary-container border-2 border-surface-container-lowest"></div>
+</div>
+<span class="text-body-md font-body-md text-on-surface-variant text-sm">+12 se unieron</span>
+</div>
+</div>
+</article>
+</section>
+<!-- Padding for bottom nav -->
+<div class="h-8"></div>
+</main>
+<!-- BottomNavBar -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-6 pb-6 pt-3 bg-surface/80 dark:bg-background/80 backdrop-blur-xl rounded-t-[32px] shadow-[0_-4px_20px_rgba(31,31,36,0.05)]">
+<!-- Active: Explore -->
+<button class="flex flex-col items-center justify-center text-primary dark:text-primary-fixed-dim font-bold scale-95 transition-transform duration-150">
+<span class="material-symbols-outlined icon-fill text-[28px] mb-1">explore</span>
+<span class="text-label-md font-label-md">Explore</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors">
+<span class="material-symbols-outlined text-[28px] mb-1">group</span>
+<span class="text-label-md font-label-md">Connect</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors">
+<span class="material-symbols-outlined text-[28px] mb-1">celebration</span>
+<span class="text-label-md font-label-md">Enjoy</span>
+</button>
+</nav>
+</body></html>

@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PARCHA2 - Login</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error": "#ba1a1a",
+                        "on-surface-variant": "#4f4634",
+                        "primary-container": "#ffc83d",
+                        "on-background": "#1b1b20",
+                        "surface-container": "#f0edf4",
+                        "surface-container-highest": "#e4e1e8",
+                        "primary": "#785a00",
+                        "surface-bright": "#fbf8ff",
+                        "on-secondary-fixed": "#40000c",
+                        "surface-tint": "#785a00",
+                        "inverse-surface": "#303035",
+                        "tertiary-container": "#d3c9ff",
+                        "tertiary": "#603ce2",
+                        "on-error-container": "#93000a",
+                        "on-primary-fixed": "#251a00",
+                        "tertiary-fixed-dim": "#cabeff",
+                        "on-secondary-fixed-variant": "#910228",
+                        "on-secondary-container": "#640018",
+                        "inverse-on-surface": "#f2eff6",
+                        "on-tertiary-container": "#5a34dc",
+                        "outline": "#817661",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed": "#ffdf9c",
+                        "surface-variant": "#e4e1e8",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-fixed-variant": "#4816cb",
+                        "surface-dim": "#dbd9e0",
+                        "on-error": "#ffffff",
+                        "surface": "#fbf8ff",
+                        "tertiary-fixed": "#e6deff",
+                        "background": "#fbf8ff",
+                        "error-container": "#ffdad6",
+                        "on-primary-fixed-variant": "#5b4300",
+                        "on-primary-container": "#715400",
+                        "primary-fixed-dim": "#f5bf34",
+                        "outline-variant": "#d2c5ad",
+                        "secondary": "#b3253d",
+                        "surface-container-low": "#f5f2f9",
+                        "secondary-fixed-dim": "#ffb3b6",
+                        "on-tertiary-fixed": "#1c0062",
+                        "secondary-fixed": "#ffdada",
+                        "inverse-primary": "#f5bf34",
+                        "on-secondary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "on-surface": "#1b1b20",
+                        "secondary-container": "#ff5e70",
+                        "surface-container-high": "#eae7ee"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-desktop": "32px",
+                        "margin-mobile": "16px",
+                        "xl": "64px",
+                        "xs": "4px",
+                        "container-max": "1280px",
+                        "lg": "40px",
+                        "md": "24px",
+                        "sm": "12px",
+                        "gutter": "20px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Plus Jakarta Sans", "sans-serif"],
+                        "button": ["Plus Jakarta Sans", "sans-serif"],
+                        "display-lg": ["Plus Jakarta Sans", "sans-serif"],
+                        "headline-lg-mobile": ["Plus Jakarta Sans", "sans-serif"],
+                        "headline-lg": ["Plus Jakarta Sans", "sans-serif"],
+                        "label-md": ["Plus Jakarta Sans", "sans-serif"],
+                        "body-lg": ["Inter", "sans-serif"],
+                        "body-md": ["Inter", "sans-serif"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "700" }],
+                        "button": ["16px", { "lineHeight": "24px", "fontWeight": "700" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+                        "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "700" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        /* Base styles */
+        body {
+            background-color: theme('colors.background');
+            color: theme('colors.on-background');
+            font-family: theme('fontFamily.body-md');
+        }
+        
+        /* Custom Utilities */
+        .glass-card {
+            background: rgba(251, 248, 255, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- Top Navigation Area (Header Placeholder for Desktop) -->
+<!-- Note: Top Navigation shell is suppressed per instructions for Login/Transactional pages, 
+         but we keep a minimalist brand anchor. -->
+<header class="absolute top-0 w-full z-50 flex justify-between items-center px-margin-desktop py-4 bg-transparent">
+<div class="flex items-center gap-2">
+<span class="font-display-lg text-headline-md font-extrabold text-primary">PARCHA2</span>
+</div>
+<div class="hidden md:flex items-center gap-sm">
+<a class="font-button text-button text-on-surface-variant hover:text-primary transition-colors px-4 py-2" href="#">Help</a>
+</div>
+</header>
+<!-- Main Content Area: Split Screen Layout -->
+<main class="flex-grow flex flex-col md:flex-row min-h-screen">
+<!-- Left Side: Image / Brand Vibe -->
+<div class="hidden md:flex w-1/2 relative overflow-hidden bg-surface-container">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="A vibrant, high-energy photograph of diverse young adults celebrating at an outdoor summer festival during golden hour. The lighting is warm and sun-drenched, creating a feeling of optimism and social connection. The scene is full of life, with subtle lens flares and a deep sense of community. The color palette heavily features warm yellows, corals, and purples reflecting the Modern-Vibrant aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD_itrNVwdC2FNqbPqDRQ52J-zSa_NpSaaDfGxeqeGMKQKx8YxUYomVEdfbFMRDNkBE8AhLrAYzAp_YmaQZ3PfE80Vu0VYtHYKYmXdQ_-FHuOG_fvbt7J_SJ-zMLMJEqxJvQkjFM8IYzMQVDkkneyn4WfHzjiAJMTL5ljK7rhXStot3w_uiO761y4gyTHCrOYPt-RAPaBKeTzj2boOnuh3kq3k1_v3J9klePlKfQRewnMWjT9GoVuY8SA')"></div>
+<!-- Gradient Overlay for subtle depth -->
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent mix-blend-multiply opacity-60"></div>
+<!-- Floating Aesthetic Element -->
+<div class="absolute bottom-xl left-margin-desktop text-surface-container-lowest max-w-md z-10 glass-card p-md rounded-xl shadow-lg">
+<h2 class="font-headline-lg text-headline-lg mb-xs">Join the Celebration.</h2>
+<p class="font-body-lg text-body-lg text-surface-bright/90">Connect with communities, discover events, and experience the energy.</p>
+</div>
+</div>
+<!-- Right Side: Login Form -->
+<div class="w-full md:w-1/2 flex items-center justify-center p-margin-mobile md:p-margin-desktop bg-surface">
+<div class="w-full max-w-md space-y-lg">
+<!-- Header -->
+<div class="space-y-xs text-center md:text-left pt-xl md:pt-0">
+<h1 class="font-display-lg text-headline-lg md:text-display-lg text-on-background">Welcome Back</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Log in to continue your journey.</p>
+</div>
+<!-- Form -->
+<form action="#" class="space-y-md" method="POST">
+<div class="space-y-xs">
+<label class="block font-label-md text-label-md text-on-surface-variant" for="email">Email Address</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline" style="font-variation-settings: 'FILL' 0;">mail</span>
+<input class="w-full pl-10 pr-4 py-3 bg-surface-container-lowest border border-outline-variant rounded-lg font-body-md text-body-md text-on-background placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-primary focus:border-primary transition-shadow" id="email" name="email" placeholder="hello@example.com" required="" type="email"/>
+</div>
+</div>
+<div class="space-y-xs">
+<div class="flex justify-between items-center">
+<label class="block font-label-md text-label-md text-on-surface-variant" for="password">Password</label>
+<a class="font-label-md text-label-md text-primary hover:text-primary-fixed-dim transition-colors" href="#">Forgot password?</a>
+</div>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline" style="font-variation-settings: 'FILL' 0;">lock</span>
+<input class="w-full pl-10 pr-10 py-3 bg-surface-container-lowest border border-outline-variant rounded-lg font-body-md text-body-md text-on-background placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-primary focus:border-primary transition-shadow" id="password" name="password" placeholder="••••••••" required="" type="password"/>
+<button aria-label="Toggle password visibility" class="absolute right-3 top-1/2 -translate-y-1/2 text-outline hover:text-on-surface-variant transition-colors" type="button">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">visibility_off</span>
+</button>
+</div>
+</div>
+<!-- Actions -->
+<div class="pt-sm space-y-sm">
+<button class="w-full bg-primary-container text-on-primary-container hover:bg-primary-fixed-dim active:scale-95 transition-all duration-150 font-button text-button py-3 px-6 rounded-full shadow-sm flex items-center justify-center gap-2" type="submit">
+                            Log In
+                            <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">arrow_forward</span>
+</button>
+<div class="text-center font-body-md text-body-md text-on-surface-variant mt-md">
+                            Don't have an account? <a class="font-label-md text-label-md text-tertiary hover:text-tertiary-fixed-dim transition-colors" href="#">Sign up</a>
+</div>
+</div>
+</form>
+<!-- Divider -->
+<div class="relative flex items-center py-sm">
+<div class="flex-grow border-t border-outline-variant"></div>
+<span class="flex-shrink-0 mx-4 font-label-md text-label-md text-outline">or continue with</span>
+<div class="flex-grow border-t border-outline-variant"></div>
+</div>
+<!-- Social Login -->
+<div class="grid grid-cols-2 gap-sm">
+<button class="flex items-center justify-center gap-2 py-3 px-4 bg-surface-container-lowest border-2 border-outline-variant hover:border-primary rounded-xl font-button text-button text-on-background transition-colors active:scale-95 duration-150" type="button">
+<span class="material-symbols-outlined text-on-background" style="font-variation-settings: 'FILL' 0;">account_circle</span>
+                        Google
+                    </button>
+<button class="flex items-center justify-center gap-2 py-3 px-4 bg-surface-container-lowest border-2 border-outline-variant hover:border-primary rounded-xl font-button text-button text-on-background transition-colors active:scale-95 duration-150" type="button">
+<span class="material-symbols-outlined text-on-background" style="font-variation-settings: 'FILL' 0;">file_download</span>
+                        Apple
+                    </button>
+</div>
+</div>
+</div>
+</main>
+</body></html>
